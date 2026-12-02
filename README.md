@@ -8,13 +8,6 @@
   Catálogo, biblioteca pessoal, avaliações e base para downloads via torrent de jogos e arquivos de distribuição autorizada.
 </p>
 
-<p align="center">
-  <img src="assets/hydra.png" alt="Logo da Hydra" width="96" />
-  <br />
-  <strong>Projeto de portfólio para candidatura à Hydra</strong>
-  <br />
-  <sub>Projeto independente de portfólio, sem vínculo oficial com a Hydra.</sub>
-</p>
 
 <p align="center">
   <img alt="Node.js 24" src="https://img.shields.io/badge/Node.js-24-35C990" />
@@ -23,13 +16,6 @@
   <img alt="PostgreSQL 18" src="https://img.shields.io/badge/PostgreSQL-18-35C990" />
 </p>
 
-## Por que quero fazer parte da Hydra
-
-Meu nome é **Kaike Ferreira Alves**. Videogames são meu hobby favorito e uma parte importante da minha vida. Se não fosse pela democratização do acesso aos jogos, esse contato não teria acontecido tão cedo.
-
-Eu me identifico com a ideia de tornar a descoberta e a instalação de jogos mais acessíveis, principalmente para quem não tem familiaridade ou segurança para navegar por sites de distribuição. Hoje, como desenvolvedor, quero usar minhas habilidades para facilitar esse acesso e melhorar a experiência de outros jogadores.
-
-Tenho muita vontade de trabalhar na Hydra, aprender com a equipe e ajudar na missão do produto. Criei o GameShelf para me aproximar dos desafios técnicos apresentados na vaga e demonstrar minha disposição de construir, aprender e contribuir.
 
 ## O que o projeto faz
 
